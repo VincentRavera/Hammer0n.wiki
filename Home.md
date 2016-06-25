@@ -1,5 +1,5 @@
 WIP !
 
-It should generate a Video from a music, by integrating 2D wave equations.
+It should generate a video from a music, by integrating 2D wave equations.
 
-It is ot working yet.
+It is not working yet.
